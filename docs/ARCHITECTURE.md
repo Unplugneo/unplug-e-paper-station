@@ -2,7 +2,7 @@
 
 [Back to the showcase](../README.md) · [Interface walkthrough](INTERFACE.md)
 
-The E-paper Home Station runs on a Raspberry Pi 4. Eight physical keys control a Python application that renders the interface on a Waveshare e-paper display and routes playback to a USB amplifier or a Google Cast speaker.
+The Unplug E-paper Station runs on a Raspberry Pi 4. Eight physical keys control a Python application that renders the interface on a Waveshare e-paper display and routes playback to a USB amplifier or a Google Cast speaker.
 
 | Component | Role |
 |---|---|
