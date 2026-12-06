@@ -1,4 +1,4 @@
-# E-paper Home Station
+# Unplug E-paper Station
 
 A Raspberry Pi appliance that brings music, radio, podcasts, weather and local transport to a single e-paper display tucked into a photo frame, all controlled by eight physical keys.
 
